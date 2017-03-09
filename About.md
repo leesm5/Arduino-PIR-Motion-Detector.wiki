@@ -1,1 +1,1 @@
-Test
+I created a low cost motion detecting system for my class. The original idea was to keep track of how long my house mates were in the shower and to notify them if they were taking a long time. 
