@@ -7,6 +7,10 @@ The Arduino Uno is a low cost microprocessor that has many libraries that can be
 ###HC-SR501 PIR Motion Detector ~ $8
 The HC-SR501 is a low cost passive infrared motion detector. It detects changes in infrared light and outputs high if motion has been detected. A range of 3-7 meters can be adjusted and is suitable for many projects. There are only three pins that need to be wired. They are power, output, and ground. The power connects the 5V supply on the Arduino Uno, the Output connects to a Digital Input, and the ground connects to GND. This device also features sensitivity adjust that changes between 3-5 meters and time delay adjust, which changes how long after detection that the device will start to detect motion again. 
 
+For this project, the motion detector is set to repeatable trigger. This means that when the motion detector detects motion, it outputs a high for for a predetermined amount of time. In this case, four seconds. During this period of high output, the detector will continue to detect motion, hence the trigger is repeatable. This allows to motion detector to continuously output a high voltage when motion is continuously happening, like someone moving in a shower.
+
+After motion stops being detected, there is a three second period when the motion detector does not detect motion. After this period then it will detect motion again.
+
 ![](https://i1.wp.com/henrysbench.capnfatz.com/wp-content/uploads/2016/02/HC-SR501.jpg)
 ![](https://image5.sahibinden.com/photos/03/24/61/398032461thc.jpg)
 
