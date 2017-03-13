@@ -22,3 +22,7 @@ The code posted below was used as a starting point for this project. His code al
       pirValue = digitalRead(pirPin);
       digitalWrite(ledPin, pirValue);
     }
+
+
+###Citations
+The information about the HC-SR501 Motion Detector from [Henrys Bench](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/) was used in the planning and implementation of this project
