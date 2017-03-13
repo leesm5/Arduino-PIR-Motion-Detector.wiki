@@ -1,5 +1,17 @@
 ###Circuit
-The circuit for this device is relatively simple. An online working version of the circuit is linked below. It allows the code to be executed in a browser and to experiment with the HC-SR501 motion detector. 
+The circuit for this device is relatively simple. An online working version of the circuit is linked below. It allows the code to be executed in a browser and to experiment with the HC-SR501 motion detector.
+
+The Green LED is connected to digital pin 12 as an output.
+
+The Yellow LED is connected to digital pin 11 as an output.
+
+The Red LED is connected to digital pin 13 as an output.
+
+The Piezo Buzzer is connected to digital pin 3 as an output.
+
+The PIR Motion Detector's output pin is connected to digital pin 7 as an input.
+
+
 
 [Circuits.io Online Circuit](https://circuits.io/circuits/4222301-pir-motion-detector)
 ![](https://github.com/leesm5/Arduino-PIR-Motion-Detector/blob/master/PIR-Motion-Detector.png)
