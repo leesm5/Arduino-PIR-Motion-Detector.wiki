@@ -6,7 +6,7 @@
 
 [Final Product/Demo](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki/Final-Product-Demo)
 
-[Known Issues](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki/Known-Issues--Design-Changes)
+[Known Issues](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki/Known-Issues)
 
 [Base Code and Citations](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki/Base-Code-and-Citations)
 
