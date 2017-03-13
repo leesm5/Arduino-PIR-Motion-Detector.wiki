@@ -8,4 +8,6 @@
 
 [Known Issues](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki/Known-Issues--Design-Changes)
 
+[Base Code and Citations](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki/Base-Code-and-Citations)
+
 [HC-SR501 Documentation](https://www.mpja.com/download/31227sc.pdf)
