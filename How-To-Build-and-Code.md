@@ -17,7 +17,7 @@ The PIR Motion Detector's output pin is connected to digital pin 7 as an input.
 ![](https://github.com/leesm5/Arduino-PIR-Motion-Detector/blob/master/PIR-Motion-Detector.png)
 
 ###Code
-The code is posted below. It allows the user to define each threshold to the minutes and seconds of their choosing. To begin, the green LED is illuminated. When motion is detected, the program begins counting up at approximately 210 counts per second. This number is used to define one second for the threshold values. What happens at each threshold is below.
+The code I wrote is posted below. It allows the user to define each threshold to the minutes and seconds of their choosing. To begin, the green LED is illuminated. When motion is detected, the program begins counting up at approximately 210 counts per second. This number is used to define one second for the threshold values. What happens at each threshold is below.
 
 No Motion Detected - Green LED illuminated
 
