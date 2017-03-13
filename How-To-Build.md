@@ -5,6 +5,20 @@ The circuit for this device is relatively simple. An online working version of t
 ![](https://github.com/leesm5/Arduino-PIR-Motion-Detector/blob/master/PIR-Motion-Detector.png)
 
 ###Code
+The code is posted below. It allows the user to define each threshold to the minutes and seconds of their choosing. To begin, the green LED is illuminated. When motion is detected, the program begins counting up at approximately 210 counts per second. This number is used to define one second for the threshold values. What happens at each threshold is below.
+
+No motion detected - Green LED illuminated
+
+Motion Detected - Green LED and Yellow LED illuminated
+
+thr1 reached - Yellow LED illuminated
+
+thr2 reached - Yellow LED and Red LED illuminated
+
+thr3 reached - Red LED illuminated
+
+thr4 reached - Red LED illuminated and Piezo buzzer activated
+
         //Scott Lee - Miami University - 8 March 2017
         
         const int ledPinRed = 13; //set pins for leds
