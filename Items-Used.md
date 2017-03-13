@@ -5,7 +5,7 @@ The Arduino Uno is a low cost microprocessor that has many libraries that can be
 
 
 ###HC-SR501 PIR Motion Detector ~ $8
-The HC-SR501 is a low cost passive infrared motion detector. It detects changes in infrared light and outputs high if motion has been detected. A range of 3-7 meters can be adjusted and is suitable for many projects. There are only three pins that need to be wired. They are power, output, and ground. This device also features sensitivity adjust that changes between 3-5 meters and time delay adjust, which changes how long after detection that the device will start to detect motion again. 
+The HC-SR501 is a low cost passive infrared motion detector. It detects changes in infrared light and outputs high if motion has been detected. A range of 3-7 meters can be adjusted and is suitable for many projects. There are only three pins that need to be wired. They are power, output, and ground. The power connects the 5V supply on the Arduino Uno, the Output connects to a Digital Input, and the ground connects to GND. This device also features sensitivity adjust that changes between 3-5 meters and time delay adjust, which changes how long after detection that the device will start to detect motion again. 
 
 ![](https://i1.wp.com/henrysbench.capnfatz.com/wp-content/uploads/2016/02/HC-SR501.jpg)
 ![](https://image5.sahibinden.com/photos/03/24/61/398032461thc.jpg)
@@ -16,10 +16,13 @@ http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-h
 
 
 ###LED Lights
+Three LED lights are used. One green, one yellow and one red. Each LED is connected to a Digital Output pin through a 220Ohm resistor and then connected to GND.
+
+![](http://a.pragprog.com/magazines/2010-07/images/leds__4z1zpv__.jpg)
+![](https://s-media-cache-ak0.pinimg.com/originals/63/c4/82/63c482e0784a8fdae8f51fe3c18e5f0f.png)
 
 
 ###Piezo Buzzer
 
 
 
-220Ohm Resistors
