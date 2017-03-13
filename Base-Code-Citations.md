@@ -1,7 +1,7 @@
 ###Base Code
 The code posted below was used as a starting point for this project. His code along with documentation on the HC_SR501 sensor were utilized.
 
-`//Henry's Bench
+    `//Henry's Bench
 // HC-SR501 Motion Detector
 // Sample Sketch
 
