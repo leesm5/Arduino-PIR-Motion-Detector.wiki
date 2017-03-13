@@ -10,3 +10,6 @@ Implementing a timer with the arduino based on a high output of the motion detec
 The piezo buzzer is cheap and found in many kits, but it is not very loud. To improve this project a louder speaker could be used to make the project more useful. A link to an example of this is below.
 
 [Louder Speaker Demo](https://diyhacking.com/arduino-speaker/)
+
+####Startup Time
+The HC-SR501 takes about a minute to fully boot up. This should be taken into account in given applications.
