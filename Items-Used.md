@@ -25,6 +25,10 @@ Three LED lights are used. One green, one yellow and one red. Each LED anode is 
 ![](http://a.pragprog.com/magazines/2010-07/images/leds__4z1zpv__.jpg)
 ![](https://s-media-cache-ak0.pinimg.com/originals/63/c4/82/63c482e0784a8fdae8f51fe3c18e5f0f.png)
 
+### 220Ohm Resistors
+Three resistors are used for the LEDs
+
+![](http://sonlineshop.com/image/cache/data/resistor/220E_resistor-500x500.jpg)
 
 ###Piezo Buzzer
 A piezo buzzer is a small device that makes noise when a positive voltage is applied to it. Its anode is hooked up to a digital out pin and its cathode is connected to GND.
