@@ -1,1 +1,1 @@
-![Home](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki)
+[Home](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki)
