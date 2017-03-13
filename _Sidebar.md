@@ -1,3 +1,1 @@
-Test
-
-Test2
+[![Completed Project_2](https://github.com/leesm5/Arduino-PIR-Motion-Detector/blob/master/Final_Product_2.jpeg)](Home)
