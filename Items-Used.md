@@ -16,13 +16,15 @@ http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-h
 
 
 ###LED Lights
-Three LED lights are used. One green, one yellow and one red. Each LED is connected to a Digital Output pin through a 220Ohm resistor and then connected to GND.
+Three LED lights are used. One green, one yellow and one red. Each LED anode is connected to a Digital Output pin through a 220Ohm resistor and the cathode is connected to GND.
 
 ![](http://a.pragprog.com/magazines/2010-07/images/leds__4z1zpv__.jpg)
 ![](https://s-media-cache-ak0.pinimg.com/originals/63/c4/82/63c482e0784a8fdae8f51fe3c18e5f0f.png)
 
 
 ###Piezo Buzzer
+A piezo buzzer is a small device that makes noise when a positive voltage is applied to it. Its anode is hooked up to a digital out pin and its cathode is connected to GND.
 
+![](https://maltarotors.com/wp-content/uploads/2016/04/piezo-buzzer.jpg)
 
 
