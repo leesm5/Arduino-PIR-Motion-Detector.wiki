@@ -49,6 +49,7 @@ The code is commented so beginner programmers will be able to change the thresho
         const int m = 60 * s; //60 seconds - 1 minute
         
         //define thresholds to change states
+        //to change times, change the number of minutes and number of seconds below
         const int thr1 = 0 * m + 3 * s;
         const int thr2 = 0 * m + 5 * s;
         const int thr3 = 0 * m + 8 * s;
