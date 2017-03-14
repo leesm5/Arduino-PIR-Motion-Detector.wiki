@@ -1,4 +1,4 @@
-### Known Issues
+## Known Issues
 
 #### Sensitivity/Accuracy
 The main issue is the sensitivity of the HC-SR501 sensor. It is cheap and not accurate enough to be relied on for real security. It is perfectly acceptable for a fun project or annoying your housemates with a buzzer when they take too long of a shower.
