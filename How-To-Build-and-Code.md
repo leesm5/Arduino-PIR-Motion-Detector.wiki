@@ -1,4 +1,4 @@
-###Circuit
+### Circuit
 The circuit for this device is relatively simple. An online working version of the circuit is linked below. It allows the code to be executed in a browser and to experiment with the HC-SR501 motion detector.
 
 The Green LED is connected to digital pin 12 as an output.
@@ -16,7 +16,7 @@ The PIR Motion Detector's output pin is connected to digital pin 7 as an input.
 [Circuits.io Online Circuit](https://circuits.io/circuits/4222301-pir-motion-detector)
 ![](https://github.com/leesm5/Arduino-PIR-Motion-Detector/blob/master/PIR-Motion-Detector.png)
 
-###Code
+### Code
 The code I wrote is posted below. It allows the user to define each threshold to the minutes and seconds of their choosing. To begin, the green LED is illuminated. When motion is detected, the program begins counting up at approximately 210 counts per second. This number is used to define one second for the threshold values. What happens at each threshold is below.
 
 No Motion Detected - Green LED illuminated
@@ -30,6 +30,8 @@ Threshold 2 reached - Yellow LED and Red LED illuminated
 Threshold 3 reached - Red LED illuminated
 
 Threshold 4 reached - Red LED illuminated and Piezo buzzer activated
+
+The code is commented so beginner programmers will be able to change the threshold values and what happens when each threshold is met. This is a good base of code to experiment with different arduino projects and applications.
 
         //Scott Lee - Miami University - 8 March 2017
         
