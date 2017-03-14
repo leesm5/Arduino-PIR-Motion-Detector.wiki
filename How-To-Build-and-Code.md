@@ -1,4 +1,4 @@
-### Circuit
+## Circuit
 The circuit for this device is relatively simple. An online working version of the circuit is linked below. It allows the code to be executed in a browser and to experiment with the HC-SR501 motion detector.
 
 [Circuits.io Online Circuit](https://circuits.io/circuits/4222301-pir-motion-detector)
@@ -18,7 +18,7 @@ The PIR Motion Detector's output pin is connected to digital pin 7 as an input.
 
 
 
-### Code
+## Code
 The code I wrote is posted below. It allows the user to define each threshold to the minutes and seconds of their choosing. To begin, the green LED is illuminated. When motion is detected, the program begins counting up at approximately 210 counts per second. This number is used to define one second for the threshold values. What happens at each threshold is below.
 
 No Motion Detected - Green LED illuminated
