@@ -1,4 +1,4 @@
-###Base Code
+### Base Code
 The code posted below was used as a starting point for this project. His code along with documentation on the HC_SR501 sensor were utilized.
 
     //Henry's Bench
@@ -24,10 +24,10 @@ The code posted below was used as a starting point for this project. His code al
     }
 
 
-###Citations
+### Citations
 
-#####Henrys Bench (accessed 03/03/2017)
+##### Henrys Bench (accessed 03/03/2017)
 The information about the HC-SR501 Motion Detector from [Henrys Bench](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/) was used in the planning and implementation of this project
 
-#####MPJA (accessed 03/01/2017)
+##### MPJA (accessed 03/01/2017)
 The official documentation for the HC-SR501 sensor was taken from https://www.mpja.com/download/31227sc.pdf
